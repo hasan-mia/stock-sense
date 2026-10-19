@@ -5,8 +5,8 @@
   "main": "src/index.js",
   "type": "commonjs",
   "scripts": {
-    "start": "node src/index.js",
-    "dev": "nodemon src/index.js",
+    "start": "node init && node src/index.js",
+    "dev": "node init && nodemon src/index.js",
     "format": "prettier --write \"src/**/*.js\" \"*.js\" README.md package.json",
     "format:check": "prettier --check \"src/**/*.js\" \"*.js\" README.md package.json",
     "pm2:start": "pm2 start ecosystem.config.js",
